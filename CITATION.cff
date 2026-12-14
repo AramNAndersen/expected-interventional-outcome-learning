@@ -1,10 +1,14 @@
 cff-version: 1.2.0
 message: "Cite this software when reusing the experiments. Cite the accompanying manuscript when referring to Expected Interventional Outcome Learning."
 type: software
-title: "Expected Interventional Outcome Learning: simulations and reproducibility material"
+title: "Expected Interventional Outcome Learning: Simulations and Reproducibility Material"
+version: "1.0.0"
+license: MIT
 authors:
   - family-names: Andersen
     given-names: Aram Nikolai
+    orcid: "https://orcid.org/0009-0005-4574-1907"
+repository-code: "https://github.com/AramNAndersen/expected-interventional-outcome-learning"
 abstract: "Synthetic experiments on design-prior weighting, latent-target calibration, and hidden-state recovery under structurally aligned surrogate supervision."
 keywords:
   - causal inference
