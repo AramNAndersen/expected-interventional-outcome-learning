@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite this software when reusing the experiments. Cite the accompanying manuscript when referring to Expected Interventional Outcome Learning."
+type: software
+title: "Expected Interventional Outcome Learning: simulations and reproducibility material"
+authors:
+  - family-names: Andersen
+    given-names: Aram Nikolai
+abstract: "Synthetic experiments on design-prior weighting, latent-target calibration, and hidden-state recovery under structurally aligned surrogate supervision."
+keywords:
+  - causal inference
+  - interventional design
+  - supervised learning
+  - latent variables
+  - importance weighting

@@ -1,0 +1,361 @@
+setup,seed,model,metric_name,loss_name,eval_design,value,p_main,tv_alpha,kl_alpha_vs_alpha0,sigma_x
+latent_continuous,0,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.0011708048405125737,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,0,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.0011676980648189783,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,0,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.0014192331582307816,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,0,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.0013827693182975054,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,0,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.001446056179702282,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,0,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.0014717451995238662,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,1,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.0014546586899086833,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,1,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.001457036822102964,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,1,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.0013016420416533947,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,1,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.0012617912143468857,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,1,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.0012573212152346969,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,1,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.001319349859841168,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,2,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.0012449632631614804,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,2,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.0013277317630127072,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,2,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.0014729289105162024,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,2,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.0017414885805919766,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,2,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.001077098771929741,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,2,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.00106014811899513,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,3,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.00109857099596411,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,3,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.0012888159835711122,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,3,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.00121025659609586,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,3,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.0013074477901682258,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,3,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.0013692538486793637,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,3,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.0018903069430962205,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,4,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.0013931381981819868,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,4,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.0012782836565747857,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,4,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.0025412042159587145,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,4,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.0024257919285446405,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,4,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.0016853684792295098,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,4,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.0016120508080348372,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,5,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.001358052366413176,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,5,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.001180040999315679,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,5,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.0018282042583450675,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,5,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.0016921726055443287,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,5,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.001220207428559661,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,5,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.000990747706964612,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,6,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.0013006995432078838,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,6,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.0011550112394616008,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,6,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.0020225313492119312,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,6,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.0019947111140936613,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,6,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.0014594381209462881,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,6,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.0013862337218597531,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,7,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.0017780362395569682,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,7,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.001324332319200039,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,7,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.001927929581142962,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,7,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.0015250230208039284,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,7,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.0017491881735622883,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,7,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.0013057705946266651,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,8,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.0012140471953898668,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,8,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.0011493457714095712,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,8,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.0014338684268295765,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,8,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.001419659936800599,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,8,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.0013459586771205068,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,8,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.0012974258279427886,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,9,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.0013414827408269048,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,9,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.0012330423342064023,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,9,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.001365342061035335,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,9,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.0014832167653366923,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,9,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.0011409088037908077,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,9,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.001170928357169032,0.6,0.40000009536743164,0.3347952365875244,0.05
+latent_continuous,0,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.001613358617760241,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,0,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.0018906161421909928,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,0,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.0033563070464879274,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,0,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.0032715476118028164,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,0,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.0019177125068381429,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,0,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.002137549687176943,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,1,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.0016141225351020694,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,1,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.0017663799226284027,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,1,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.0017982644494622946,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,1,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.0020022601820528507,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,1,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.0015912284143269062,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,1,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.001776325167156756,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,2,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.0015949314692988992,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,2,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.0018316571367904544,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,2,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.0034179887734353542,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,2,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.003160676918923855,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,2,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.0015730787999927998,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,2,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.001761200255714357,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,3,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.001602338394150138,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,3,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.001933409832417965,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,3,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.0027881579007953405,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,3,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.0030932724475860596,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,3,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.0018288943683728576,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,3,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.0025306218303740025,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,4,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.0016614345367997885,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,4,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.0018450312782078981,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,4,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.0025268890894949436,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,4,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.003656140761449933,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,4,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.0017473259940743446,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,4,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.0017879356164485216,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,5,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.00208660657517612,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,5,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.0016777405980974436,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,5,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.002653533825650811,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,5,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.0026280353777110577,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,5,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.0027968233916908503,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,5,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.0022442922927439213,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,6,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.0019089850829914212,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,6,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.0017593703232705593,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,6,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.0027869425248354673,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,6,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.0025845179334282875,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,6,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.0021621983032673597,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,6,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.0019334506941959262,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,7,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.0021125543862581253,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,7,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.0022454706486314535,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,7,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.00220684427767992,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,7,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.002328452654182911,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,7,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.0019826944917440414,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,7,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.0018853951478376985,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,8,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.001644135219976306,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,8,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.0016267959726974368,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,8,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.003542277030646801,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,8,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.003476388519629836,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,8,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.0017967263702303171,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,8,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.0016728461487218738,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,9,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.0017759116599336267,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,9,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.001814872259274125,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,9,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.0017404482932761312,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,9,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.002055835211649537,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,9,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.0017547656316310167,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,9,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.0019117820775136352,0.6,0.40000009536743164,0.3347952365875244,0.1
+latent_continuous,0,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.0033521056175231934,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,0,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.004533002153038979,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,0,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.006655238103121519,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,0,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.007038271985948086,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,0,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.0035129617899656296,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,0,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.004084623418748379,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,1,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.0030629760585725307,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,1,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.004006484989076853,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,1,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.004090957343578339,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,1,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.00540593545883894,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,1,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.003411057172343135,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,1,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.004448106978088617,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,2,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.00281907944008708,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,2,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.004192024935036898,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,2,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.008525214157998562,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,2,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.00851324014365673,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,2,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.002925856737419963,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,2,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.0040930407121777534,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,3,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.0028452062979340553,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,3,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.0043906583450734615,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,3,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.008194261230528355,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,3,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.008685650303959846,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,3,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.002915708813816309,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,3,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.00396353006362915,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,4,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.0032636551186442375,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,4,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.005120265297591686,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,4,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.00412599416449666,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,4,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.005789328832179308,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,4,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.003240713384002447,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,4,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.0042408849112689495,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,5,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.003954238258302212,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,5,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.004226687364280224,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,5,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.004791302140802145,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,5,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.005129112862050533,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,5,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.005246539134532213,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,5,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.005505851469933987,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,6,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.0035841178614646196,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,6,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.004859223961830139,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,6,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.008564019575715065,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,6,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.007785564288496971,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,6,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.0034783300943672657,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,6,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.00427068630233407,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,7,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.003921549767255783,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,7,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.005743324290961027,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,7,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.005336264614015818,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,7,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.00791157502681017,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,7,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.003795942524448037,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,7,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.004978570621460676,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,8,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.0033174585551023483,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,8,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.00438807113096118,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,8,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.012046117335557938,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,8,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.010044186376035213,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,8,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.0037130580749362707,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,8,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.004430422093719244,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,9,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.003770786104723811,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,9,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.0046929726377129555,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,9,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.004530996084213257,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,9,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.007163679227232933,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,9,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.004010215867310762,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,9,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.00501659931614995,0.6,0.40000009536743164,0.3347952365875244,0.15
+latent_continuous,0,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.0077423169277608395,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,0,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.011202800087630749,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,0,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.023978762328624725,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,0,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.025417033582925797,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,0,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.008611371740698814,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,0,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.011148841120302677,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,1,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.008127684704959393,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,1,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.012290041893720627,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,1,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.012552153319120407,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,1,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.018730660900473595,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,1,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.008147569373250008,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,1,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.011093545705080032,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,2,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.006547835189849138,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,2,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.011468364857137203,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,2,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.010111641138792038,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,2,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.015251224860548973,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,2,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.006730357185006142,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,2,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.011383960023522377,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,3,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.007168962620198727,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,3,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.011805103160440922,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,3,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.015790864825248718,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,3,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.02392992563545704,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,3,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.008034630678594112,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,3,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.011153019033372402,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,4,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.006939497776329517,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,4,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.013360041193664074,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,4,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.011746600270271301,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,4,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.016847319900989532,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,4,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.007664901670068502,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,4,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.01156280655413866,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,5,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.008367768488824368,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,5,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.01206545066088438,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,5,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.011857623234391212,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,5,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.018631258979439735,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,5,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.01000003982335329,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,5,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.01184980757534504,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,6,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.008230917155742645,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,6,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.013285775668919086,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,6,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.013959591276943684,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,6,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.017783138900995255,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,6,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.008306927047669888,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,6,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.012208993546664715,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,7,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.008572482503950596,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,7,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.01508560311049223,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,7,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.011473449878394604,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,7,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.019507450982928276,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,7,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.008737282827496529,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,7,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.01415329985320568,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,8,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.007871823385357857,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,8,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.012752996757626534,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,8,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.03648810088634491,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,8,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.030928265303373337,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,8,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.008968513458967209,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,8,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.012031910941004753,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,9,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.00893702358007431,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,9,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.01297053787857294,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,9,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.011373806744813919,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,9,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.018890535458922386,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,9,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.009811626747250557,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,9,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.013131508603692055,0.6,0.40000009536743164,0.3347952365875244,0.2
+latent_continuous,0,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.033198826014995575,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,0,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.05144882574677467,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,0,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.09598486870527267,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,0,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.09565850347280502,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,0,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.03750692680478096,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,0,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.04789227619767189,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,1,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.03527095913887024,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,1,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.0560515858232975,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,1,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.07080177962779999,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,1,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.10747809708118439,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,1,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.03700406104326248,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,1,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.04845207557082176,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,2,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.029545241966843605,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,2,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.053309209644794464,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,2,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.051242515444755554,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,2,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.07050980627536774,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,2,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.03298015147447586,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,2,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.05199172720313072,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,3,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.03382639214396477,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,3,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.05406729504466057,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,3,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.05111014097929001,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,3,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.07743711769580841,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,3,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.038436468690633774,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,3,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.05067097023129463,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,4,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.03137228265404701,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,4,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.059548020362854004,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,4,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.05453328788280487,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,4,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.08429259061813354,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,4,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.03525994345545769,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,4,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.05368276312947273,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,5,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.03187946230173111,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,5,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.05236470326781273,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,5,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.051628727465867996,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,5,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.08036842942237854,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,5,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.040388766676187515,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,5,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.05019255355000496,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,6,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.031458884477615356,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,6,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.05646389722824097,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,6,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.04695708677172661,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,6,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.08647897839546204,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,6,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.03617745265364647,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,6,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.05303248018026352,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,7,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.03396780416369438,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,7,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.06064548343420029,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,7,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.05916988477110863,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,7,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.10157133638858795,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,7,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.036599572747945786,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,7,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.05748504400253296,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,8,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.03280648961663246,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,8,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.0566556490957737,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,8,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.05604430288076401,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,8,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.07902128994464874,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,8,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.03797890618443489,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,8,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.051025792956352234,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,9,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.032037198543548584,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,9,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.05719694495201111,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,9,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.04458927735686302,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,9,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.0815201923251152,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,9,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.035124968737363815,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,9,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.052733298391103745,0.6,0.40000009536743164,0.3347952365875244,0.3
+latent_continuous,0,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.08344107121229172,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,0,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.13444077968597412,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,0,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.1950422078371048,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,0,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.22149460017681122,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,0,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.09611266106367111,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,0,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.12418101727962494,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,1,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.08809207379817963,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,1,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.13717792928218842,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,1,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.12817208468914032,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,1,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.19100187718868256,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,1,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.10454323142766953,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,1,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.12783953547477722,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,2,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.07773906737565994,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,2,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.13560649752616882,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,2,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.13038761913776398,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,2,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.17691294848918915,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,2,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.08751502633094788,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,2,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.12668071687221527,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,3,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.08450339734554291,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,3,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.1375269889831543,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,3,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.11681994050741196,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,3,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.18755638599395752,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,3,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.10048823058605194,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,3,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.12505494058132172,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,4,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.08305229246616364,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,4,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.14730478823184967,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,4,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.1405811458826065,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,4,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.20192047953605652,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,4,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.09953489154577255,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,4,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.13615922629833221,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,5,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.0828339159488678,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,5,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.1358315646648407,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,5,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.1354067325592041,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,5,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.19167377054691315,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,5,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.10702924430370331,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,5,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.1218068078160286,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,6,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.08156700432300568,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,6,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.1444447785615921,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,6,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.11260581016540527,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,6,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.20601782202720642,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,6,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.09893505275249481,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,6,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.13584935665130615,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,7,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.08669549226760864,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,7,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.14663535356521606,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,7,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.1364949494600296,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,7,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.23648524284362793,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,7,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.0946323573589325,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,7,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.13337332010269165,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,8,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.08461079001426697,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,8,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.14308777451515198,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,8,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.14288824796676636,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,8,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.19976356625556946,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,8,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.09937674552202225,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,8,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.12814001739025116,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,9,Naive ERM,posterior_mean_mse_empirical,mse,empirical,0.07747690379619598,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,9,Naive ERM,posterior_mean_mse_balanced,mse,balanced,0.13833239674568176,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,9,Class-balanced,posterior_mean_mse_empirical,mse,empirical,0.1087472140789032,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,9,Class-balanced,posterior_mean_mse_balanced,mse,balanced,0.19402813911437988,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,9,EIL (control-balanced),posterior_mean_mse_empirical,mse,empirical,0.09429677575826645,0.6,0.40000009536743164,0.3347952365875244,0.4
+latent_continuous,9,EIL (control-balanced),posterior_mean_mse_balanced,mse,balanced,0.1311141550540924,0.6,0.40000009536743164,0.3347952365875244,0.4

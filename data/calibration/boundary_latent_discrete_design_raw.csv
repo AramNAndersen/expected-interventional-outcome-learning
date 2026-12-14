@@ -1,0 +1,361 @@
+setup,seed,model,metric_name,loss_name,eval_design,value,p_main,tv_alpha,kl_alpha_vs_alpha0,sigma
+latent_discrete,0,Naive ERM,soft_nll_empirical,nll,empirical,0.009811772033572197,0.2,0.0,0.0,0.5
+latent_discrete,0,Naive ERM,soft_nll_balanced,nll,balanced,0.008906024508178234,0.2,0.0,0.0,0.5
+latent_discrete,0,Class-balanced,soft_nll_empirical,nll,empirical,0.009327479638159275,0.2,0.0,0.0,0.5
+latent_discrete,0,Class-balanced,soft_nll_balanced,nll,balanced,0.007805257104337215,0.2,0.0,0.0,0.5
+latent_discrete,0,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.009548142552375793,0.2,0.0,0.0,0.5
+latent_discrete,0,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.00811863411217928,0.2,0.0,0.0,0.5
+latent_discrete,1,Naive ERM,soft_nll_empirical,nll,empirical,0.009697959758341312,0.2,0.0,0.0,0.5
+latent_discrete,1,Naive ERM,soft_nll_balanced,nll,balanced,0.00758923776447773,0.2,0.0,0.0,0.5
+latent_discrete,1,Class-balanced,soft_nll_empirical,nll,empirical,0.009115559048950672,0.2,0.0,0.0,0.5
+latent_discrete,1,Class-balanced,soft_nll_balanced,nll,balanced,0.007474706973880529,0.2,0.0,0.0,0.5
+latent_discrete,1,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.008938580751419067,0.2,0.0,0.0,0.5
+latent_discrete,1,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.007380770519375801,0.2,0.0,0.0,0.5
+latent_discrete,2,Naive ERM,soft_nll_empirical,nll,empirical,0.00807228870689869,0.2,0.0,0.0,0.5
+latent_discrete,2,Naive ERM,soft_nll_balanced,nll,balanced,0.008387304842472076,0.2,0.0,0.0,0.5
+latent_discrete,2,Class-balanced,soft_nll_empirical,nll,empirical,0.007439677137881517,0.2,0.0,0.0,0.5
+latent_discrete,2,Class-balanced,soft_nll_balanced,nll,balanced,0.007890482433140278,0.2,0.0,0.0,0.5
+latent_discrete,2,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.007464849855750799,0.2,0.0,0.0,0.5
+latent_discrete,2,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.00802252721041441,0.2,0.0,0.0,0.5
+latent_discrete,3,Naive ERM,soft_nll_empirical,nll,empirical,0.006982433144003153,0.2,0.0,0.0,0.5
+latent_discrete,3,Naive ERM,soft_nll_balanced,nll,balanced,0.008862643502652645,0.2,0.0,0.0,0.5
+latent_discrete,3,Class-balanced,soft_nll_empirical,nll,empirical,0.007257552817463875,0.2,0.0,0.0,0.5
+latent_discrete,3,Class-balanced,soft_nll_balanced,nll,balanced,0.009091861546039581,0.2,0.0,0.0,0.5
+latent_discrete,3,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.007343005388975143,0.2,0.0,0.0,0.5
+latent_discrete,3,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.008969636633992195,0.2,0.0,0.0,0.5
+latent_discrete,4,Naive ERM,soft_nll_empirical,nll,empirical,0.006608654744923115,0.2,0.0,0.0,0.5
+latent_discrete,4,Naive ERM,soft_nll_balanced,nll,balanced,0.006950539071112871,0.2,0.0,0.0,0.5
+latent_discrete,4,Class-balanced,soft_nll_empirical,nll,empirical,0.0066351196728646755,0.2,0.0,0.0,0.5
+latent_discrete,4,Class-balanced,soft_nll_balanced,nll,balanced,0.0066849784925580025,0.2,0.0,0.0,0.5
+latent_discrete,4,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.006851693615317345,0.2,0.0,0.0,0.5
+latent_discrete,4,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.006684861611574888,0.2,0.0,0.0,0.5
+latent_discrete,5,Naive ERM,soft_nll_empirical,nll,empirical,0.007036860566586256,0.2,0.0,0.0,0.5
+latent_discrete,5,Naive ERM,soft_nll_balanced,nll,balanced,0.008275283500552177,0.2,0.0,0.0,0.5
+latent_discrete,5,Class-balanced,soft_nll_empirical,nll,empirical,0.00657506613060832,0.2,0.0,0.0,0.5
+latent_discrete,5,Class-balanced,soft_nll_balanced,nll,balanced,0.008174112066626549,0.2,0.0,0.0,0.5
+latent_discrete,5,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.006473877001553774,0.2,0.0,0.0,0.5
+latent_discrete,5,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.007982111535966396,0.2,0.0,0.0,0.5
+latent_discrete,6,Naive ERM,soft_nll_empirical,nll,empirical,0.008270196616649628,0.2,0.0,0.0,0.5
+latent_discrete,6,Naive ERM,soft_nll_balanced,nll,balanced,0.008753202855587006,0.2,0.0,0.0,0.5
+latent_discrete,6,Class-balanced,soft_nll_empirical,nll,empirical,0.00840734038501978,0.2,0.0,0.0,0.5
+latent_discrete,6,Class-balanced,soft_nll_balanced,nll,balanced,0.009132920764386654,0.2,0.0,0.0,0.5
+latent_discrete,6,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.008274382911622524,0.2,0.0,0.0,0.5
+latent_discrete,6,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.008760888129472733,0.2,0.0,0.0,0.5
+latent_discrete,7,Naive ERM,soft_nll_empirical,nll,empirical,0.006855306681245565,0.2,0.0,0.0,0.5
+latent_discrete,7,Naive ERM,soft_nll_balanced,nll,balanced,0.008088823407888412,0.2,0.0,0.0,0.5
+latent_discrete,7,Class-balanced,soft_nll_empirical,nll,empirical,0.0070351529866456985,0.2,0.0,0.0,0.5
+latent_discrete,7,Class-balanced,soft_nll_balanced,nll,balanced,0.008417907170951366,0.2,0.0,0.0,0.5
+latent_discrete,7,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.007264113985002041,0.2,0.0,0.0,0.5
+latent_discrete,7,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.00888906791806221,0.2,0.0,0.0,0.5
+latent_discrete,8,Naive ERM,soft_nll_empirical,nll,empirical,0.006703305058181286,0.2,0.0,0.0,0.5
+latent_discrete,8,Naive ERM,soft_nll_balanced,nll,balanced,0.0081264553591609,0.2,0.0,0.0,0.5
+latent_discrete,8,Class-balanced,soft_nll_empirical,nll,empirical,0.007148124743252993,0.2,0.0,0.0,0.5
+latent_discrete,8,Class-balanced,soft_nll_balanced,nll,balanced,0.008591252379119396,0.2,0.0,0.0,0.5
+latent_discrete,8,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.006742461118847132,0.2,0.0,0.0,0.5
+latent_discrete,8,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.008193588815629482,0.2,0.0,0.0,0.5
+latent_discrete,9,Naive ERM,soft_nll_empirical,nll,empirical,0.007465561386197805,0.2,0.0,0.0,0.5
+latent_discrete,9,Naive ERM,soft_nll_balanced,nll,balanced,0.009375332854688168,0.2,0.0,0.0,0.5
+latent_discrete,9,Class-balanced,soft_nll_empirical,nll,empirical,0.00854242779314518,0.2,0.0,0.0,0.5
+latent_discrete,9,Class-balanced,soft_nll_balanced,nll,balanced,0.010397927835583687,0.2,0.0,0.0,0.5
+latent_discrete,9,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.007875962182879448,0.2,0.0,0.0,0.5
+latent_discrete,9,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.009609906934201717,0.2,0.0,0.0,0.5
+latent_discrete,0,Naive ERM,soft_nll_empirical,nll,empirical,0.008299958892166615,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,0,Naive ERM,soft_nll_balanced,nll,balanced,0.008136758580803871,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,0,Class-balanced,soft_nll_empirical,nll,empirical,0.008079612627625465,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,0,Class-balanced,soft_nll_balanced,nll,balanced,0.0077906157821416855,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,0,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.00824869517236948,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,0,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.008183088153600693,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,1,Naive ERM,soft_nll_empirical,nll,empirical,0.008653759956359863,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,1,Naive ERM,soft_nll_balanced,nll,balanced,0.007652114611119032,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,1,Class-balanced,soft_nll_empirical,nll,empirical,0.008223245851695538,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,1,Class-balanced,soft_nll_balanced,nll,balanced,0.0076535651460289955,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,1,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.009028646163642406,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,1,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.007617202587425709,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,2,Naive ERM,soft_nll_empirical,nll,empirical,0.008033770136535168,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,2,Naive ERM,soft_nll_balanced,nll,balanced,0.008153206668794155,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,2,Class-balanced,soft_nll_empirical,nll,empirical,0.007863164879381657,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,2,Class-balanced,soft_nll_balanced,nll,balanced,0.008097666315734386,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,2,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.007717519998550415,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,2,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.007834750227630138,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,3,Naive ERM,soft_nll_empirical,nll,empirical,0.006809642072767019,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,3,Naive ERM,soft_nll_balanced,nll,balanced,0.009466043673455715,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,3,Class-balanced,soft_nll_empirical,nll,empirical,0.007194850593805313,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,3,Class-balanced,soft_nll_balanced,nll,balanced,0.00953641440719366,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,3,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.006849626544862986,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,3,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.009105341508984566,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,4,Naive ERM,soft_nll_empirical,nll,empirical,0.007110133301466703,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,4,Naive ERM,soft_nll_balanced,nll,balanced,0.006466303952038288,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,4,Class-balanced,soft_nll_empirical,nll,empirical,0.007039709482342005,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,4,Class-balanced,soft_nll_balanced,nll,balanced,0.006449686363339424,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,4,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.0070796203799545765,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,4,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.006264255382120609,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,5,Naive ERM,soft_nll_empirical,nll,empirical,0.0072457450442016125,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,5,Naive ERM,soft_nll_balanced,nll,balanced,0.009083818644285202,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,5,Class-balanced,soft_nll_empirical,nll,empirical,0.006890672259032726,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,5,Class-balanced,soft_nll_balanced,nll,balanced,0.00817037746310234,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,5,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.007181106600910425,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,5,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.0080691147595644,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,6,Naive ERM,soft_nll_empirical,nll,empirical,0.00870942696928978,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,6,Naive ERM,soft_nll_balanced,nll,balanced,0.008828958496451378,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,6,Class-balanced,soft_nll_empirical,nll,empirical,0.008387786336243153,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,6,Class-balanced,soft_nll_balanced,nll,balanced,0.00907834991812706,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,6,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.008659806102514267,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,6,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.00854663085192442,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,7,Naive ERM,soft_nll_empirical,nll,empirical,0.007241846062242985,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,7,Naive ERM,soft_nll_balanced,nll,balanced,0.008224784396588802,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,7,Class-balanced,soft_nll_empirical,nll,empirical,0.0073280478827655315,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,7,Class-balanced,soft_nll_balanced,nll,balanced,0.008365471847355366,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,7,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.007420191541314125,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,7,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.008426030166447163,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,8,Naive ERM,soft_nll_empirical,nll,empirical,0.007351388223469257,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,8,Naive ERM,soft_nll_balanced,nll,balanced,0.008317669853568077,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,8,Class-balanced,soft_nll_empirical,nll,empirical,0.007674400229007006,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,8,Class-balanced,soft_nll_balanced,nll,balanced,0.008290707133710384,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,8,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.0077316639944911,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,8,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.008289283141493797,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,9,Naive ERM,soft_nll_empirical,nll,empirical,0.007631690241396427,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,9,Naive ERM,soft_nll_balanced,nll,balanced,0.009617656469345093,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,9,Class-balanced,soft_nll_empirical,nll,empirical,0.008260374888777733,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,9,Class-balanced,soft_nll_balanced,nll,balanced,0.010219916701316833,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,9,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.007908125407993793,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,9,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.009207463823258877,0.35,0.15000000596046448,0.054188359528779984,0.5
+latent_discrete,0,Naive ERM,soft_nll_empirical,nll,empirical,0.008792984299361706,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,0,Naive ERM,soft_nll_balanced,nll,balanced,0.007606261409819126,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,0,Class-balanced,soft_nll_empirical,nll,empirical,0.008757060393691063,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,0,Class-balanced,soft_nll_balanced,nll,balanced,0.007814401760697365,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,0,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.00924157164990902,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,0,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.008225547149777412,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,1,Naive ERM,soft_nll_empirical,nll,empirical,0.007699490059167147,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,1,Naive ERM,soft_nll_balanced,nll,balanced,0.008178530260920525,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,1,Class-balanced,soft_nll_empirical,nll,empirical,0.007619041018188,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,1,Class-balanced,soft_nll_balanced,nll,balanced,0.007620544172823429,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,1,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.008383587934076786,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,1,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.007895611226558685,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,2,Naive ERM,soft_nll_empirical,nll,empirical,0.006588772404938936,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,2,Naive ERM,soft_nll_balanced,nll,balanced,0.007843288592994213,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,2,Class-balanced,soft_nll_empirical,nll,empirical,0.0068017179146409035,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,2,Class-balanced,soft_nll_balanced,nll,balanced,0.00848913099616766,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,2,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.0071228863671422005,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,2,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.007887020707130432,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,3,Naive ERM,soft_nll_empirical,nll,empirical,0.007483314257115126,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,3,Naive ERM,soft_nll_balanced,nll,balanced,0.009329884313046932,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,3,Class-balanced,soft_nll_empirical,nll,empirical,0.007392524741590023,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,3,Class-balanced,soft_nll_balanced,nll,balanced,0.009012150578200817,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,3,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.008341220207512379,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,3,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.009902926161885262,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,4,Naive ERM,soft_nll_empirical,nll,empirical,0.0069026947021484375,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,4,Naive ERM,soft_nll_balanced,nll,balanced,0.006758698727935553,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,4,Class-balanced,soft_nll_empirical,nll,empirical,0.007314924616366625,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,4,Class-balanced,soft_nll_balanced,nll,balanced,0.006732658017426729,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,4,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.007187210489064455,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,4,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.00630949204787612,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,5,Naive ERM,soft_nll_empirical,nll,empirical,0.006178787909448147,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,5,Naive ERM,soft_nll_balanced,nll,balanced,0.008984616957604885,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,5,Class-balanced,soft_nll_empirical,nll,empirical,0.006299344357103109,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,5,Class-balanced,soft_nll_balanced,nll,balanced,0.00805649720132351,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,5,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.007632828317582607,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,5,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.008449576795101166,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,6,Naive ERM,soft_nll_empirical,nll,empirical,0.008300663903355598,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,6,Naive ERM,soft_nll_balanced,nll,balanced,0.009172898717224598,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,6,Class-balanced,soft_nll_empirical,nll,empirical,0.00832423660904169,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,6,Class-balanced,soft_nll_balanced,nll,balanced,0.00985761545598507,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,6,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.00934760831296444,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,6,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.00928462203592062,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,7,Naive ERM,soft_nll_empirical,nll,empirical,0.006793188396841288,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,7,Naive ERM,soft_nll_balanced,nll,balanced,0.008568418212234974,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,7,Class-balanced,soft_nll_empirical,nll,empirical,0.00630949018523097,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,7,Class-balanced,soft_nll_balanced,nll,balanced,0.008351940661668777,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,7,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.006804863456636667,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,7,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.008313078433275223,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,8,Naive ERM,soft_nll_empirical,nll,empirical,0.008272244594991207,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,8,Naive ERM,soft_nll_balanced,nll,balanced,0.008866949006915092,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,8,Class-balanced,soft_nll_empirical,nll,empirical,0.00781710259616375,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,8,Class-balanced,soft_nll_balanced,nll,balanced,0.008642803877592087,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,8,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.009531035088002682,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,8,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.008190618827939034,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,9,Naive ERM,soft_nll_empirical,nll,empirical,0.006932554300874472,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,9,Naive ERM,soft_nll_balanced,nll,balanced,0.009970058687031269,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,9,Class-balanced,soft_nll_empirical,nll,empirical,0.007662028539925814,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,9,Class-balanced,soft_nll_balanced,nll,balanced,0.010049131698906422,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,9,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.00807357206940651,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,9,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.009189608506858349,0.5,0.29999998211860657,0.19274479150772095,0.5
+latent_discrete,0,Naive ERM,soft_nll_empirical,nll,empirical,0.008431200869381428,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,0,Naive ERM,soft_nll_balanced,nll,balanced,0.007625735364854336,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,0,Class-balanced,soft_nll_empirical,nll,empirical,0.008525165729224682,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,0,Class-balanced,soft_nll_balanced,nll,balanced,0.0076729049906134605,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,0,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.008755186572670937,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,0,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.007702669128775597,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,1,Naive ERM,soft_nll_empirical,nll,empirical,0.007423862814903259,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,1,Naive ERM,soft_nll_balanced,nll,balanced,0.008312166668474674,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,1,Class-balanced,soft_nll_empirical,nll,empirical,0.007839947007596493,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,1,Class-balanced,soft_nll_balanced,nll,balanced,0.007448812015354633,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,1,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.007624257355928421,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,1,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.007723918184638023,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,2,Naive ERM,soft_nll_empirical,nll,empirical,0.006484855432063341,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,2,Naive ERM,soft_nll_balanced,nll,balanced,0.007999354042112827,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,2,Class-balanced,soft_nll_empirical,nll,empirical,0.006329082418233156,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,2,Class-balanced,soft_nll_balanced,nll,balanced,0.008019578643143177,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,2,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.0072523863054811954,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,2,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.007943048141896725,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,3,Naive ERM,soft_nll_empirical,nll,empirical,0.007361380383372307,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,3,Naive ERM,soft_nll_balanced,nll,balanced,0.009589276276528835,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,3,Class-balanced,soft_nll_empirical,nll,empirical,0.007366843055933714,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,3,Class-balanced,soft_nll_balanced,nll,balanced,0.009666046127676964,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,3,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.007342352066189051,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,3,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.009018467739224434,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,4,Naive ERM,soft_nll_empirical,nll,empirical,0.006239770911633968,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,4,Naive ERM,soft_nll_balanced,nll,balanced,0.006536263972520828,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,4,Class-balanced,soft_nll_empirical,nll,empirical,0.0065355123952031136,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,4,Class-balanced,soft_nll_balanced,nll,balanced,0.006950106006115675,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,4,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.006859051529318094,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,4,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.006431179586797953,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,5,Naive ERM,soft_nll_empirical,nll,empirical,0.005652069114148617,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,5,Naive ERM,soft_nll_balanced,nll,balanced,0.008703132160007954,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,5,Class-balanced,soft_nll_empirical,nll,empirical,0.00577186094596982,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,5,Class-balanced,soft_nll_balanced,nll,balanced,0.008309990167617798,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,5,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.006394743919372559,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,5,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.008486277423799038,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,6,Naive ERM,soft_nll_empirical,nll,empirical,0.007359481416642666,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,6,Naive ERM,soft_nll_balanced,nll,balanced,0.00977849680930376,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,6,Class-balanced,soft_nll_empirical,nll,empirical,0.007239168975502253,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,6,Class-balanced,soft_nll_balanced,nll,balanced,0.010110192932188511,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,6,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.008288484066724777,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,6,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.008924583904445171,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,7,Naive ERM,soft_nll_empirical,nll,empirical,0.006628005765378475,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,7,Naive ERM,soft_nll_balanced,nll,balanced,0.008375637233257294,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,7,Class-balanced,soft_nll_empirical,nll,empirical,0.006647235713899136,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,7,Class-balanced,soft_nll_balanced,nll,balanced,0.008934995159506798,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,7,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.007571237627416849,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,7,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.008338775485754013,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,8,Naive ERM,soft_nll_empirical,nll,empirical,0.007561614736914635,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,8,Naive ERM,soft_nll_balanced,nll,balanced,0.00953286699950695,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,8,Class-balanced,soft_nll_empirical,nll,empirical,0.007509518414735794,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,8,Class-balanced,soft_nll_balanced,nll,balanced,0.008685139939188957,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,8,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.01107730995863676,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,8,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.008626202121376991,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,9,Naive ERM,soft_nll_empirical,nll,empirical,0.006835644133388996,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,9,Naive ERM,soft_nll_balanced,nll,balanced,0.010368715971708298,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,9,Class-balanced,soft_nll_empirical,nll,empirical,0.006926785688847303,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,9,Class-balanced,soft_nll_balanced,nll,balanced,0.010525145567953587,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,9,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.007608013693243265,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,9,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.009413269348442554,0.6,0.40000009536743164,0.3347952365875244,0.5
+latent_discrete,0,Naive ERM,soft_nll_empirical,nll,empirical,0.00746532715857029,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,0,Naive ERM,soft_nll_balanced,nll,balanced,0.007523592095822096,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,0,Class-balanced,soft_nll_empirical,nll,empirical,0.007374593056738377,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,0,Class-balanced,soft_nll_balanced,nll,balanced,0.007487292401492596,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,0,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.008243557065725327,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,0,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.007977161556482315,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,1,Naive ERM,soft_nll_empirical,nll,empirical,0.007289189845323563,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,1,Naive ERM,soft_nll_balanced,nll,balanced,0.009069256484508514,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,1,Class-balanced,soft_nll_empirical,nll,empirical,0.007128353696316481,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,1,Class-balanced,soft_nll_balanced,nll,balanced,0.008250533603131771,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,1,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.007885066792368889,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,1,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.007805227302014828,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,2,Naive ERM,soft_nll_empirical,nll,empirical,0.007050144951790571,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,2,Naive ERM,soft_nll_balanced,nll,balanced,0.009733027778565884,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,2,Class-balanced,soft_nll_empirical,nll,empirical,0.006831966806203127,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,2,Class-balanced,soft_nll_balanced,nll,balanced,0.008471603505313396,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,2,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.007736422587186098,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,2,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.008145341649651527,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,3,Naive ERM,soft_nll_empirical,nll,empirical,0.0062173702754080296,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,3,Naive ERM,soft_nll_balanced,nll,balanced,0.010367057286202908,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,3,Class-balanced,soft_nll_empirical,nll,empirical,0.006306823343038559,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,3,Class-balanced,soft_nll_balanced,nll,balanced,0.009731573984026909,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,3,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.006899269763380289,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,3,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.00906758289784193,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,4,Naive ERM,soft_nll_empirical,nll,empirical,0.006051985081285238,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,4,Naive ERM,soft_nll_balanced,nll,balanced,0.006857766769826412,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,4,Class-balanced,soft_nll_empirical,nll,empirical,0.006271661259233952,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,4,Class-balanced,soft_nll_balanced,nll,balanced,0.007105031982064247,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,4,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.007296275347471237,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,4,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.007112228311598301,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,5,Naive ERM,soft_nll_empirical,nll,empirical,0.006328910123556852,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,5,Naive ERM,soft_nll_balanced,nll,balanced,0.009534534998238087,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,5,Class-balanced,soft_nll_empirical,nll,empirical,0.0065216198563575745,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,5,Class-balanced,soft_nll_balanced,nll,balanced,0.008521228097379208,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,5,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.008024275302886963,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,5,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.008105987682938576,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,6,Naive ERM,soft_nll_empirical,nll,empirical,0.008240575902163982,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,6,Naive ERM,soft_nll_balanced,nll,balanced,0.01059337705373764,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,6,Class-balanced,soft_nll_empirical,nll,empirical,0.007991521619260311,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,6,Class-balanced,soft_nll_balanced,nll,balanced,0.010069264099001884,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,6,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.008483478799462318,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,6,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.009620442986488342,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,7,Naive ERM,soft_nll_empirical,nll,empirical,0.006528292782604694,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,7,Naive ERM,soft_nll_balanced,nll,balanced,0.008782746270298958,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,7,Class-balanced,soft_nll_empirical,nll,empirical,0.006484288722276688,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,7,Class-balanced,soft_nll_balanced,nll,balanced,0.008564216084778309,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,7,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.007851035334169865,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,7,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.008884822949767113,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,8,Naive ERM,soft_nll_empirical,nll,empirical,0.006821476388722658,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,8,Naive ERM,soft_nll_balanced,nll,balanced,0.009331134147942066,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,8,Class-balanced,soft_nll_empirical,nll,empirical,0.006877415347844362,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,8,Class-balanced,soft_nll_balanced,nll,balanced,0.0089705940335989,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,8,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.011291399598121643,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,8,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.008993974886834621,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,9,Naive ERM,soft_nll_empirical,nll,empirical,0.0072625549510121346,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,9,Naive ERM,soft_nll_balanced,nll,balanced,0.011254443787038326,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,9,Class-balanced,soft_nll_empirical,nll,empirical,0.00725947692990303,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,9,Class-balanced,soft_nll_balanced,nll,balanced,0.01169290766119957,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,9,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.009075112640857697,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,9,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.009232361800968647,0.7,0.5,0.5341106653213501,0.5
+latent_discrete,0,Naive ERM,soft_nll_empirical,nll,empirical,0.006924103945493698,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,0,Naive ERM,soft_nll_balanced,nll,balanced,0.007657358888536692,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,0,Class-balanced,soft_nll_empirical,nll,empirical,0.007155175786465406,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,0,Class-balanced,soft_nll_balanced,nll,balanced,0.0077651976607739925,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,0,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.008892583660781384,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,0,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.008605300448834896,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,1,Naive ERM,soft_nll_empirical,nll,empirical,0.007343904115259647,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,1,Naive ERM,soft_nll_balanced,nll,balanced,0.00886086281388998,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,1,Class-balanced,soft_nll_empirical,nll,empirical,0.007500797975808382,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,1,Class-balanced,soft_nll_balanced,nll,balanced,0.009360882453620434,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,1,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.008756947703659534,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,1,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.007202994544059038,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,2,Naive ERM,soft_nll_empirical,nll,empirical,0.006468652747571468,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,2,Naive ERM,soft_nll_balanced,nll,balanced,0.010044912807643414,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,2,Class-balanced,soft_nll_empirical,nll,empirical,0.006137622985988855,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,2,Class-balanced,soft_nll_balanced,nll,balanced,0.008642567321658134,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,2,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.010059261694550514,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,2,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.008610059507191181,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,3,Naive ERM,soft_nll_empirical,nll,empirical,0.005790076218545437,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,3,Naive ERM,soft_nll_balanced,nll,balanced,0.01049290131777525,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,3,Class-balanced,soft_nll_empirical,nll,empirical,0.006209470797330141,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,3,Class-balanced,soft_nll_balanced,nll,balanced,0.009080976247787476,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,3,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.007803968619555235,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,3,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.009468366391956806,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,4,Naive ERM,soft_nll_empirical,nll,empirical,0.006084933411329985,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,4,Naive ERM,soft_nll_balanced,nll,balanced,0.0067801643162965775,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,4,Class-balanced,soft_nll_empirical,nll,empirical,0.006296773906797171,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,4,Class-balanced,soft_nll_balanced,nll,balanced,0.007239362690597773,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,4,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.0067191650159657,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,4,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.006542227230966091,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,5,Naive ERM,soft_nll_empirical,nll,empirical,0.0054025971330702305,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,5,Naive ERM,soft_nll_balanced,nll,balanced,0.010228613391518593,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,5,Class-balanced,soft_nll_empirical,nll,empirical,0.005473185796290636,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,5,Class-balanced,soft_nll_balanced,nll,balanced,0.009184971451759338,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,5,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.0065796696580946445,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,5,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.008332421071827412,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,6,Naive ERM,soft_nll_empirical,nll,empirical,0.006389240734279156,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,6,Naive ERM,soft_nll_balanced,nll,balanced,0.010506377555429935,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,6,Class-balanced,soft_nll_empirical,nll,empirical,0.006464884616434574,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,6,Class-balanced,soft_nll_balanced,nll,balanced,0.010907363146543503,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,6,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.008687380701303482,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,6,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.009059182368218899,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,7,Naive ERM,soft_nll_empirical,nll,empirical,0.006687971297651529,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,7,Naive ERM,soft_nll_balanced,nll,balanced,0.010103581473231316,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,7,Class-balanced,soft_nll_empirical,nll,empirical,0.006242757197469473,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,7,Class-balanced,soft_nll_balanced,nll,balanced,0.009149979799985886,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,7,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.007045591715723276,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,7,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.009713401086628437,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,8,Naive ERM,soft_nll_empirical,nll,empirical,0.006279291585087776,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,8,Naive ERM,soft_nll_balanced,nll,balanced,0.010612167418003082,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,8,Class-balanced,soft_nll_empirical,nll,empirical,0.006414974108338356,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,8,Class-balanced,soft_nll_balanced,nll,balanced,0.009806962683796883,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,8,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.00865580141544342,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,8,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.00916870404034853,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,9,Naive ERM,soft_nll_empirical,nll,empirical,0.006647979374974966,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,9,Naive ERM,soft_nll_balanced,nll,balanced,0.01198003813624382,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,9,Class-balanced,soft_nll_empirical,nll,empirical,0.007509594317525625,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,9,Class-balanced,soft_nll_balanced,nll,balanced,0.013164657168090343,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,9,EIL (control-balanced),soft_nll_empirical,nll,empirical,0.009414171800017357,0.8,0.5999999642372131,0.8317766189575195,0.5
+latent_discrete,9,EIL (control-balanced),soft_nll_balanced,nll,balanced,0.009687983430922031,0.8,0.5999999642372131,0.8317766189575195,0.5

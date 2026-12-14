@@ -1,0 +1,92 @@
+{
+  "output_dir": "hidden_activity_outputs",
+  "device": "cuda",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "n_train": 20000,
+  "n_calib": 5000,
+  "n_test": 5000,
+  "batch_size": 256,
+  "hidden_dim": 64,
+  "lr": 0.001,
+  "num_epochs": 50,
+  "num_workers": 0,
+  "ci_z": 1.96,
+  "hill_C_max": 3.0,
+  "hill_n": 3.0,
+  "hill_K": 1.0,
+  "hill_theta": 0.5,
+  "hill_sigma_x": 0.3,
+  "hill_d": 5,
+  "hill_noise_levels": [
+    0.0,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "hill_rep_eta": 0.2,
+  "hill_c_bins": 20,
+  "hill_a_bins": 20,
+  "hill_train_on_anchor_regimes_only": true,
+  "hill_anchor_low_max": 0.15,
+  "hill_anchor_high_min": 2.85,
+  "hill_balance_anchor_classes": true,
+  "hill_anchor_widths": [
+    0.15,
+    0.3,
+    0.45,
+    0.6,
+    0.75,
+    0.9,
+    1.05,
+    1.2
+  ],
+  "hill_anchor_sweep_eta": 0.2,
+  "three_sigma_x": 0.3,
+  "three_d": 5,
+  "three_noise_levels": [
+    0.0,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "three_rep_eta": 0.1,
+  "three_a_bins": 24,
+  "three_a_range": [
+    -3.0,
+    3.0
+  ],
+  "three_thresholds": [
+    -1.0,
+    1.0
+  ],
+  "three_use_buffered_supervision": true,
+  "three_buffer_delta": 0.8,
+  "three_task_supervision_balance": false,
+  "three_buffer_deltas": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.8
+  ],
+  "three_buffer_sweep_eta": 0.1,
+  "three_eval_band_halfwidth": 0.5,
+  "title_fs": 15,
+  "label_fs": 14,
+  "tick_fs": 13,
+  "legend_fs": 11
+}
