@@ -22,7 +22,7 @@ $$
 q_\alpha(z,y,x) = \alpha(z)\,P(y\mid\mathrm{do}(z))\,P(x\mid y).
 $$
 
-The recognition target is $q_\alpha(Y\mid X=x)$, with conditional mean $f_\alpha(x)=\mathbb{E}_{q_\alpha}[Y\mid X=x]$. The mechanisms can stay fixed while a change in $\alpha$ alters what a readout implies about $Y$. If the data were collected under $\alpha_0$, weighting each training example by $\alpha(z)/\alpha_0(z)$ recovers the target-design risk wherever the empirical design covers the target interventions. For hidden $Y$, training also requires a way to evaluate that risk, such as a posterior target supplied by the structural model. The surrogate-label experiments examine what can be recovered under weaker supervision.
+The recognition target is $`q_\alpha(Y\mid X=x)`$, with conditional mean $`f_\alpha(x)=\mathbb{E}_{q_\alpha}[Y\mid X=x]`$. The mechanisms can stay fixed while a change in $\alpha$ alters what a readout implies about $Y$. If the data were collected under $\alpha_0$, weighting each training example by $\alpha(z)/\alpha_0(z)$ recovers the target-design risk wherever the empirical design covers the target interventions. For hidden $Y$, training also requires a way to evaluate that risk, such as a posterior target supplied by the structural model. The surrogate-label experiments examine what can be recovered under weaker supervision.
 
 ## Results in the paper
 
