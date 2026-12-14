@@ -8,9 +8,9 @@ Aram Nikolai Andersen · BI Norwegian Business School · May 2026
 
 [![Manuscript DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25198605-blue)](https://doi.org/10.5281/zenodo.25198605)
 
-Suppose a laboratory applies one perturbation far more often than the others. A predictor trained on those observations learns to interpret ambiguous readouts in a world where that perturbation is common. What should the same readout tell us about the underlying process if each perturbation is equally likely?
+How do we define ground truth for an AI system when the process we want it to recognize is hidden? In learning from actions and interventions, we often know what was done and can observe what followed. The learning problem runs in the opposite direction to the causal process. An action influences a hidden state, and that state generates an observation. Given the observation, which states should the learner consider plausible?
 
-Expected Interventional Outcome Learning (EIL) makes the choice of intervention frequencies part of the prediction target. This repository contains the simulations, seed-level results, and figures accompanying the manuscript.
+Expected Interventional Outcome Learning (EIL) makes this question precise. When several states can produce the same observation, their relative plausibility depends in part on how often different actions give rise to them. By specifying the causal mechanisms and choosing a distribution over interventions, we define the posterior over hidden states that a neural network should learn. The paper shows how to train toward that target using data collected under a different intervention design, and when supervision derived from the interventions can recover structure in a process that was never directly labeled.
 
 ![Graphical abstract showing how intervention choice, a latent process, and multimodal readouts determine the inference target.](docs/graphical-abstract.webp)
 
